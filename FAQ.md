@@ -13,7 +13,7 @@ Yes.
 
 ###### Q: How can I play?
 
-See the [install instructions]().
+See the [install instructions](https://github.com/TWLan/twlan.github.io/wiki/Install-instructions).
 
 ###### Q: Where can I post bug reports or feature requests?
 
