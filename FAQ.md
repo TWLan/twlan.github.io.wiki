@@ -3,7 +3,9 @@
 TWLan stands for "Tribal Wars Local Area Network".  
 It is a rebuild of the [Tribal Wars browser game](https://www.tribalwars.net/), which lets you set up and play on your own (**local**) server.
 
-###### Q: 
+###### Q: Is it free?
+
+Yes.
 
 ###### Q: Where can I download it?
 
