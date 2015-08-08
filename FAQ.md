@@ -39,4 +39,7 @@ Non-alpha version will include an interface for this in the admin panel.
 There is currently no easy version to do that (which is one of the reasons the current builds are "alpha").  
 "Advanced" users can copy the folder `htdocs/config/worlds/world` to `htdocs/config/worlds/world2` (for example), and use Adminer (from the admin panel) to copy all `world_*` tables to `world2_*`.
 
-###### 
+###### Q: When will version XYZ be released?
+
+When it's ready. It's as simple as that.  
+You can monitor the [Milestones in the issue tracker](https://github.com/TWLan/Issues/milestones) to get an idea how ready it is.
